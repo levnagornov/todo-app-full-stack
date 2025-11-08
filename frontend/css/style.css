@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    background-color: white;
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+ul.nav {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.todo-list {
+    margin-top: 10px;
+    list-style: none;
+}
+
+.todo-list li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
